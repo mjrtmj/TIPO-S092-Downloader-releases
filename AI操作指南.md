@@ -1,6 +1,6 @@
 # TIPO 審查歷程下載器 — AI 操作指南（tipo-s092-cli）
 
-版本: v0.4.1
+版本: v0.4.2
 
 本文件是給 **AI 代理**（Claude、ChatGPT、Codex、Copilot…）讀的操作合約。
 使用者只要把這份文件整份交給 AI，AI 就能透過命令列下載台灣專利案在智慧財產局的
@@ -94,17 +94,17 @@ tipo-s092-cli --json <子命令> [參數]
 
 `--version`
 ```json
-{"ok": true, "cmd": "version", "version": "0.4.1"}
+{"ok": true, "cmd": "version", "version": "0.4.2"}
 ```
 
 `--help`（`for` 是子命令名，頂層說明時為 `null`；`usage` 是給人看的文字）
 ```json
-{"ok": true, "cmd": "help", "version": "0.4.1", "for": "download", "usage": "…", "hint": "…"}
+{"ok": true, "cmd": "help", "version": "0.4.2", "for": "download", "usage": "…", "hint": "…"}
 ```
 
 `normalize`
 ```json
-{"ok": true, "cmd": "normalize", "version": "0.4.1",
+{"ok": true, "cmd": "normalize", "version": "0.4.2",
  "raw": "TW 201637458", "value": "201637458", "number_type": "publication",
  "needs_lookup": true, "notes": []}
 ```
@@ -113,7 +113,7 @@ tipo-s092-cli --json <子命令> [參數]
 
 `list`
 ```json
-{"ok": true, "cmd": "list", "version": "0.4.1",
+{"ok": true, "cmd": "list", "version": "0.4.2",
  "input_raw": "I642307", "app_no": "104142817", "status": "success",
  "case_info": {"app_no": "104142817", "title": "聽取裝置", "classification": "發明",
                "case_status": "…", "application_date": "20151218",
@@ -133,7 +133,7 @@ tipo-s092-cli --json <子命令> [參數]
 `download`（`ok` 為 true 當且僅當：`status` 為 `success`；給了 `--merge` 時全卷有產出；
 給了 `--with-relations` 時關聯案查詢成功且每個關聯案也都 `ok`）
 ```json
-{"ok": true, "cmd": "download", "version": "0.4.1",
+{"ok": true, "cmd": "download", "version": "0.4.2",
  "input_raw": "104142817", "app_no": "104142817", "status": "success",
  "case_info": {"…": "同 list"}, "notes": [], "n_documents": 3,
  "counts": {"success": 2, "skipped": 1},
@@ -165,7 +165,7 @@ tipo-s092-cli --json <子命令> [參數]
 
 `batch`
 ```json
-{"ok": false, "cmd": "batch", "version": "0.4.1",
+{"ok": false, "cmd": "batch", "version": "0.4.2",
  "kind": "partial", "retry": "per_case", "error": "…",
  "list_file": "D:\\work\\cases.txt",
  "summary": {"cases": 3, "by_status": {"success": 2, "not_found": 1}, "invalid_lines": 1},
@@ -186,7 +186,7 @@ tipo-s092-cli --json <子命令> [參數]
 
 `relations`
 ```json
-{"ok": true, "cmd": "relations", "version": "0.4.1",
+{"ok": true, "cmd": "relations", "version": "0.4.2",
  "input_raw": "I642307", "app_no": "104142817", "notes": [], "n_relations": 1,
  "relations": [{"case_id": "106123456", "role": "子案", "reason": "申請分割",
                 "title": "…", "is_family": true}]}
